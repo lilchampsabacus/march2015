@@ -357,7 +357,7 @@
       <div class="payment-options">
         <label class="option-card">
           <input type="radio" name="paymentOption" value="quarterly" required>
-          <div class="option-amount">₹3,999</div>
+          <div class="option-amount">₹3,985</div>
           <div class="option-content">Quarterly</div>
           <div class="option-frequency">Every 3 months</div>
           <div class="checkmark">✓</div>
@@ -365,7 +365,7 @@
 
         <label class="option-card">
           <input type="radio" name="paymentOption" value="halfyearly" required>
-          <div class="option-amount">₹7,999</div>
+          <div class="option-amount">₹7,985</div>
           <div class="option-content">Half-Yearly</div>
           <div class="option-frequency">Every 6 months</div>
           <div class="checkmark">✓</div>
@@ -373,7 +373,7 @@
 
         <label class="option-card">
           <input type="radio" name="paymentOption" value="yearly" required>
-          <div class="option-amount">₹14,999</div>
+          <div class="option-amount">₹14,985</div>
           <div class="option-content">Yearly</div>
           <div class="option-frequency">Every 12 months</div>
           <div class="checkmark">✓</div>
@@ -394,7 +394,7 @@
           </div>
           <div class="info-item">
             <span class="info-label">💰 Payment Option</span>
-            <span class="info-value" id="paymentOptionDisplay">Half-Yearly - ₹7,999</span>
+            <span class="info-value" id="paymentOptionDisplay">Half-Yearly - ₹7,985</span>
           </div>
           <div class="info-item">
             <span class="info-label">🎯 Total Payments</span>
@@ -513,11 +513,11 @@ function calculatePaymentSchedule(startMonth, paymentDate, paymentType) {
   // Get base amount per month
   let baseMonthlyAmount = 0;
   if (paymentType === 'quarterly') {
-    baseMonthlyAmount = 3999 / 3;
+    baseMonthlyAmount = 3985 / 3;
   } else if (paymentType === 'halfyearly') {
-    baseMonthlyAmount = 7999 / 6;
+    baseMonthlyAmount = 7985 / 6;
   } else if (paymentType === 'yearly') {
-    baseMonthlyAmount = 14999 / 12;
+    baseMonthlyAmount = 14985 / 12;
   }
   
   // Generate payment schedule
@@ -557,11 +557,11 @@ function calculatePaymentSchedule(startMonth, paymentDate, paymentType) {
       amount = Math.round(baseMonthlyAmount * monthsCovered);
     } else {
       if (paymentType === 'quarterly') {
-        amount = 3999;
+        amount = 3985;
       } else if (paymentType === 'halfyearly') {
-        amount = 7999;
+        amount = 7985;
       } else if (paymentType === 'yearly') {
-        amount = 14999;
+        amount = 14985;
       }
     }
     
@@ -648,11 +648,11 @@ function displaySchedule(schedule, startMonth, paymentDate, paymentType) {
   
   let paymentDisplay = '';
   if (paymentType === 'quarterly') {
-    paymentDisplay = 'Quarterly - ₹3,999 every 3 months';
+    paymentDisplay = 'Quarterly - ₹3,985 every 3 months';
   } else if (paymentType === 'halfyearly') {
-    paymentDisplay = 'Half-Yearly - ₹7,999 every 6 months';
+    paymentDisplay = 'Half-Yearly - ₹7,985 every 6 months';
   } else {
-    paymentDisplay = 'Yearly - ₹14,999 every 12 months';
+    paymentDisplay = 'Yearly - ₹14,985 every 12 months';
   }
   
   document.getElementById('paymentOptionDisplay').textContent = paymentDisplay;
